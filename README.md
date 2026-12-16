@@ -4,7 +4,7 @@
 
 ### Vamos desenvolver algo interessante e inovador juntos?
 
-<img src="https://media4.giphy.com/media/gWbsxC2dRuijGDXPVu/giphy.gif" width="280" alt="Mordecai - Regular Show"/>
+<img src="https://i.makeagif.com/media/2-03-2022/dV4xXF.gif" width="320" alt="Mordecai - Regular Show"/>
 
 </div>
 
@@ -22,7 +22,6 @@ Me chamo **Samuel Silva**, sou de **Vitória - ES** e desenvolvedor de software 
   - Softwares agronômicos
   - Sistemas empresariais
   - Projetos Web e Mobile
-- 🕰️ Fã de *Doctor Who*, *Regular Show* e um pouco de magia (Hogwarts Legacy)
 
 ---
 
@@ -88,6 +87,6 @@ IDE desktop completa com IA nativa (Richie AI), BotForge Studio visual, terminal
 
 <div align="center">
 
-*"Allons-y!"* 🌀 — Vamos nessa?
+Vamos construir algo foda juntos? 🚀
 
 </div>
