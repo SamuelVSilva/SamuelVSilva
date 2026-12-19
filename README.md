@@ -4,7 +4,13 @@
 
 ### Vamos desenvolver algo interessante e inovador juntos?
 
-<img src="https://i.makeagif.com/media/2-03-2022/dV4xXF.gif" width="320" alt="Mordecai - Regular Show"/>
+<br>
+
+<div align="center">
+  <video src="mordecai-e-rigby-legendado.mp4" width="600" controls></video>
+</div>
+
+<br>
 
 </div>
 
