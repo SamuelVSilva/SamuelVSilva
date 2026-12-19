@@ -9,7 +9,7 @@
 <br>
 
 <div align="center">
-  <video src="mordecai-e-rigby-legendado.mp4" width="600" controls></video>
+  <video src="https://raw.githubusercontent.com/SamuelVSilva/SamuelVSilva/main/mordecai-e-rigby-legendado.mp4" width="600" controls></video>
 </div>
 
 <br>
