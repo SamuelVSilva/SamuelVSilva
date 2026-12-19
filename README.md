@@ -12,8 +12,6 @@
   <video src="https://github.com/user-attachments/assets/74b6399f-4a8e-4578-bf72-a09af1b792bf" width="600" controls></video>
 </div>
 
-https://github.com/user-attachments/assets/74b6399f-4a8e-4578-bf72-a09af1b792bf
-
 
 
 <br>
