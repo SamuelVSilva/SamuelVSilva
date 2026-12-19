@@ -4,6 +4,8 @@
 
 ### Vamos desenvolver algo interessante e inovador juntos?
 
+</div>
+
 <br>
 
 <div align="center">
@@ -11,8 +13,6 @@
 </div>
 
 <br>
-
-</div>
 
 ---
 
