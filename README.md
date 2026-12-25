@@ -35,6 +35,7 @@ Me chamo **Samuel Silva**, sou de **Vitória - ES** e desenvolvedor de software 
 
 ### 🛠️ Tecnologias & Ferramentas
 
+**Linguagens & Core**
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/PyQt6-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="PyQt6"/>
@@ -45,9 +46,29 @@ Me chamo **Samuel Silva**, sou de **Vitória - ES** e desenvolvedor de software 
   <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust"/>
   <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" alt="Lua"/>
   <img src="https://img.shields.io/badge/GDScript-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="GDScript"/>
+</p>
+
+**Frameworks & Desenvolvimento**
+<p align="left">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
+  <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift"/>
+</p>
+
+**AI Tools & Services**
+<p align="left">
   <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI"/>
-  <img src="https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic"/>
+  <img src="https://img.shields.io/badge/Codex-412991?style=for-the-badge&logo=openai&logoColor=white" alt="Codex"/>
+  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=google&logoColor=white" alt="Google Gemini"/>
+  <img src="https://img.shields.io/badge/Antigravity-8E75B2?style=for-the-badge&logo=google&logoColor=white" alt="Antigravity"/>
   <img src="https://img.shields.io/badge/xAI-000000?style=for-the-badge&logo=x&logoColor=white" alt="xAI"/>
+  <img src="https://img.shields.io/badge/Grok-000000?style=for-the-badge&logo=x&logoColor=white" alt="Grok"/>
+  <img src="https://img.shields.io/badge/Claude-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude"/>
+  <img src="https://img.shields.io/badge/Hermes_Desktop-6B7280?style=for-the-badge" alt="Hermes Desktop"/>
+  <img src="https://img.shields.io/badge/Odysseus-6B7280?style=for-the-badge" alt="Odysseus"/>
+  <img src="https://img.shields.io/badge/Kimi_AI-000000?style=for-the-badge" alt="Kimi AI"/>
+  <img src="https://img.shields.io/badge/Arena_Chat-6B7280?style=for-the-badge" alt="Arena Chat"/>
 </p>
 
 ---
@@ -95,6 +116,6 @@ IDE desktop completa com IA nativa (Richie AI), BotForge Studio visual, terminal
 
 <div align="center">
 
-Vamos construir algo foda juntos? 🚀
+Vamos construir algo incrivel juntos? 🚀
 
 </div>
